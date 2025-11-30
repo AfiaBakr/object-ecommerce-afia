@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+
+}
+
+.card-group{
+    background-image: url(/images/bg.png);
+    
+    background-repeat: repeat; /* Optional: Prevent image repetition */
+  background-position: center center; /* Optional: Center the image */
+  background-size:contain; 
+  
+}
+.myNav{
+    
+    height: 80px;
+    background-color:#FFCE1B ;
+    /* background-color:#B7410E ;
+    background-color:#FF8559 ; */
+    box-shadow: 2px 2px rgb(82, 133, 226);
+}
+.cloth{
+    font-family:cursive;
+    font-size: x-large;
+    font-weight: 600;
+    color: rgb(82, 133, 226);
+}
+.myBtn{
+    background-color: rgb(82, 133, 226);
+    color: white;
+}
+.myBtn:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid rgb(82, 133, 226);
+    box-shadow: 2px 2px rgb(82, 133, 226);
+}
+.setBtn{
+    position: static;
+
+}
+.myCarousel{
+    height: 500px;
+    margin-top: 100px;
+}
+.myCarousel img{
+   
+    width: 100%;
+    height: 500px;
+}
+.myImg{
+     height: 249px;
+    
+  object-fit: contain;
+  border-radius: 5px 5px 0px 0px ;
+}
+.card {
+    margin: 20px 0;
+  height: 400px;
+  width: 250px;
+  border: 1px solid rgb(82, 133, 226);
+}
+.card:hover{
+    transform: scale(1.05);
+    transition: .5s ease;
+    box-shadow: 3px 2px rgb(82, 133, 226);
+}
+
+.text-center .fw-semibold{
+    margin-bottom: 20px;
+}
+
+/* second footer */
+
+.footer-sec {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 60px 0px;
+}
+
+.categories,
+.trending,
+.about-us,
+.olx,
+.follow-us {
+  width: 200px;
+  height: auto;
+  color: rgb(82, 133, 226);
+  text-align: left;
+}
+.categories a,
+.trending a,
+.about-us a,
+.olx a,
+.follow-us a {
+  margin: 10px 0px;
+  font-size: 16px;
+  color: rgb(82, 133, 226);
+  text-decoration: none;
+}
+.categories a:hover,
+.trending a:hover,
+.about-us a:hover,
+.olx a:hover,
+.follow-us a:hover,
+.follow-us i:hover {
+  color: rgb(82, 133, 226);
+}
+.categories h4,
+.trending h4,
+.about-us h4,
+.olx h4,
+.follow-us h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(82, 133, 226);
+  text-align: left;
+  margin: 20px 0px;
+}
+.follow-us i {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgb(82, 133, 226);
+  border-radius: 50%;
+  background-color: transparent;
+  color: rgb(82, 133, 226);
+  padding-top: 12px;
+  padding-left: 12px;
+  margin-right: 5px;
+}
+.hr {
+  color: rgb(82, 133, 226);
+}
+/* copy right */
+.myCopyRight {
+  background-color: #FFCE1B;
+  color: rgb(82, 133, 226);
+  height: 60px;
+  padding: 20px 100px;
+}
+.myCopyRight h3 {
+  text-align: end;
+  font-size: 18px;
+}
+.clothing{
+    font-family: cursive;
+}
+/* back to top */
+
+.btt {
+  width: 160px;
+  height: 40px;
+  position: fixed;
+  right: 60px;
+  bottom: 100px;
+  background-color: #FFCE1B;
+  border: 1px solid rgb(82, 133, 226);
+  border-radius: 40px;
+  z-index: 1;
+}
+.btt:hover {
+  border: 3px solid rgb(82, 133, 226);
+  border-radius: 40px;
+  box-shadow: 0 0 5px rgb(82, 133, 226), 0 0 20px #81f2ff;
+  transition: 0.5s;
+}
+.bi-caret-up {
+  margin-right: 10px;
+}
